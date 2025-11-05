@@ -48,7 +48,7 @@ This project is a **fermentation monitoring system** built using an **ESP32 DevK
 | Ultrasonic 1 ECHO | 16      |
 | Ultrasonic 2 TRIG | 17      |
 | Ultrasonic 2 ECHO | 18      |
-| Gas Sensor Analog Out | 19   |
+| Gas Sensor Analog Out | 33  |
 
 > Refer to `diagram.json` for the complete wiring details.
 
